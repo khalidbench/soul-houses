@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: #06040F;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Twinkling star animation */
+@keyframes twinkle {
+  0%, 100% { opacity: 0.2; transform: scale(1); }
+  50%       { opacity: 1;   transform: scale(1.4); }
+}
+
+/* Chimney smoke puffs */
+@keyframes smoke {
+  0%   { transform: translateY(0)   scale(0.6); opacity: 0.7; }
+  100% { transform: translateY(-40px) scale(1.6); opacity: 0; }
+}
+
+/* Gentle float for will-o-wisps */
+@keyframes floatUp {
+  0%, 100% { transform: translateY(0px); }
+  50%       { transform: translateY(-8px); }
+}
+
+/* Soul orb pulse */
+@keyframes soulPulse {
+  0%, 100% { opacity: 0.55; transform: scale(1); }
+  50%       { opacity: 1;    transform: scale(1.25); }
+}
+
+/* Shooting star trail */
+@keyframes shootLeft {
+  0%   { opacity: 0; transform: translateX(0); }
+  15%  { opacity: 1; }
+  85%  { opacity: 1; }
+  100% { opacity: 0; transform: translateX(-80px); }
+}
+
+/* Gentle ground glow pulse */
+@keyframes glowPulse {
+  0%, 100% { opacity: 0.5; }
+  50%       { opacity: 0.9; }
+}
+
+/* Angel wing flap — left wing folds inward (scaleX shrinks from right side) */
+@keyframes wingFlapLeft {
+  0%   { transform: scaleX(1); }
+  50%  { transform: scaleX(0.45); }
+  100% { transform: scaleX(1); }
+}
+
+/* Right wing is offset by half a cycle */
+@keyframes wingFlapRight {
+  0%   { transform: scaleX(0.45); }
+  50%  { transform: scaleX(1); }
+  100% { transform: scaleX(0.45); }
+}
